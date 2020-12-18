@@ -25,7 +25,7 @@
 |professor_name|교수명(0 : 학과 게시판, 1 : 자유 게시판)|VARCHAR(30)|O|
 |user_id|사용자 ID|VARCHAR(20)|O|
 
-* **Data Input Exaple:** 200 <br />
+* **Data Input Exaple:**
 ```
 { 
     post_title : "게시글 작성 테스트 제목",
@@ -60,35 +60,23 @@
 
   `GET`
 
-*  **Data Params**
+*  **URL Params**
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|post_title|게시글 제목|VARCHAR(60)|O|
-|post_contents|게시글 내용|VARCHAR(1000)|O|
-|reply_yn|댓글 사용 유무(0 : 사용안함, 1: 사용)|VARCHAR(1)|O|
-|major_name|사용자 학과|VARCHAR(30)|O|
-|subject_name|과목명(0 : 학과 게시판, 1 : 자유 게시판)|VARCHAR(30)|O|
-|professor_name|교수명(0 : 학과 게시판, 1 : 자유 게시판)|VARCHAR(30)|O|
-|user_id|사용자 ID|VARCHAR(20)|O|
+|subject|과목명|VARCHAR(30)|O|
+|professor|교수명|VARCHAR(30)|O|
 
-* **Data Input Exaple:** 200 <br />
+
+* **Sample Call**
 ```
-{ 
-    post_title : "게시글 작성 테스트 제목",
-    post_contents : "게시글 작성 테스트 내용",
-    reply_yn : "1",
-    major_name : "컴퓨터공학과",
-    subject_name : "컴퓨터공학개론",
-    professor_name : "김진영",
-    user_id : "jy-kkkim"
-}
+http://localhost/select/컴퓨터공학개론/김진영
 ```
 
 * **Success Response**<br />
 
   * Code: 200 <br />
-  Content: `{ id : 12 }`
+  Content
 
 * **Error Response**<br />
 
