@@ -37,16 +37,20 @@
 
 * **Success Response**<br />
 
-  * Code: 200 <br />
-  Content: `{ id : 12 }`
+```
+Code: 200
+Content: { id : 12 }
+```
 
 * **Error Response**<br />
 
-  * Code: 400 BAD REQUEST <br />
-  Content: `{ error : "null 값이 존재합니다." }`
+```
+Code: 400 BAD REQUEST
+Content: { error : "null 값이 존재합니다." }
 
-  * Code: 401 UNAUTHORIZED <br />
-  Content: `{ error : "인증 실패" }`
+Code: 401 UNAUTHORIZED
+Content: { error : "인증 실패" }
+```
 
 ## 전체 게시글 조회
 * **URL**
@@ -72,14 +76,20 @@ http://localhost/select/컴퓨터공학개론/김진영
 
 * **Success Response**<br />
 
-  * Code: 200 <br />
-  Content
+```
+Code: 200
+Content:
+{
+  aa
+}
+```
 
 * **Error Response**<br />
 
-  * Code: 400 BAD REQUEST <br />
-  Content: `{ error : "null 값이 존재합니다." }`
+```
+Code: 400 BAD REQUEST
+Content: { error : "null 값이 존재합니다." }
 
-  * Code: 401 UNAUTHORIZED <br />
-  Content: `{ error : "인증 실패" }`
-
+Code: 401 UNAUTHORIZED
+Content: { error : "인증 실패" }
+```
