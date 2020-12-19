@@ -27,6 +27,11 @@
 |professor_name|교수명(0 : 학과 게시판, 1 : 자유 게시판)|VARCHAR(30)|O|
 |user_id|사용자 ID|VARCHAR(20)|O|
 
+* **Sample Call**
+```
+http://localhost:17394/board/insert
+```
+
 * **Data Input Exaple:**
 ```
 { 
@@ -188,6 +193,18 @@ Content: { error : "인증 실패" }
 |post_title|게시글 제목|VARCHAR(60)|O|
 |post_contents|게시글 내용|VARCHAR(1000)|O|
 
+* **Data Input Exaple:**
+```
+{ 
+    "post_title" : "게시글 작성 테스트 제목",
+    "post_contents" : "게시글 작성 테스트 내용",
+    "reply_yn" : "1",
+    "major_name" : "컴퓨터공학과",
+    "subject_name" : "컴퓨터공학개론",
+    "professor_name" : "김진영",
+    "user_id" : "jy-kkkim"
+}
+```
 
 * **Sample Call**
 ```
