@@ -114,7 +114,7 @@ Content: { error : "null 값이 존재합니다." }
 
 * **Method**
 
-  `POST`
+  `PUT`
 
 *  **URL Params**
 
@@ -171,7 +171,7 @@ Content: { error : "null 값이 존재합니다." }
 
 * **Method**
 
-  `GET`
+  `DELETE`
 
 *  **URL Params**
 
