@@ -178,7 +178,7 @@ Content: { error : "인증 실패" }
 
 * **Method**
 
-  `POST`
+  `PUT`
 
 *  **URL Params**
 
@@ -245,7 +245,7 @@ Content: { error : "인증 실패" }
 
 * **Method**
 
-  `GET`
+  `DELETE`
 
 *  **URL Params**
 
