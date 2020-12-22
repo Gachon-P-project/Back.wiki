@@ -18,7 +18,7 @@
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|user|사용자 ID|VARCHAR(20)|O|
+|user|사용자 학번|Int|O|
 |post|게시글 번호|Int|O|
 
 *  **Data Params**
@@ -29,7 +29,7 @@
 
 * **Sample Call**
 ```
-http://localhost:17394/reply/insert/jy11290/3
+http://localhost:17394/reply/insert/201739412/3
 ```
 
 * **Data Input Exaple:**
