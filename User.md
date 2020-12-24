@@ -3,6 +3,7 @@
 - [사용자 등록](#사용자-등록)
 - [사용자 확인 및 조회](#사용자-확인-및-조회)
 - [시간표 조회](#시간표-조회)
+- [닉네임 중복확인](#닉네임-중복확인)
 
 ## 사용자 등록
 * **URL**
@@ -291,6 +292,42 @@ http://localhost:17394/user/timetable/201739412/2020/20
         ]
     }
 ]
+```
+
+* **Error Response**<br />
+
+```
+Code: 400 BAD REQUEST
+```
+
+## 닉네임 중복확인
+* **URL**
+
+  _/user/nickname_chk/:nickname_
+
+* **Method**
+
+  `GET`
+
+*  **URL Params**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|nickname|사용할 닉네임|String|O|
+
+* **Sample Call**
+```
+http://localhost:17394/user/nickname_chk/테스트계정이다2
+```
+
+* **Success Response**<br />
+
+```
+* 사용 가능
+"사용가능한 닉네임 입니다."
+
+* 사용 불가능
+"이미 등록된 닉네임 입니다."
 ```
 
 * **Error Response**<br />
