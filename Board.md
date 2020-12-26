@@ -81,7 +81,7 @@ Content: { error : "인증 실패" }
 
 * **Sample Call**
 ```
-http://localhost/select/컴퓨터공학개론/김진영
+http://localhost:17394/board/select/컴퓨터공학개론/김진영
 ```
 
 * **Success Response**<br />
