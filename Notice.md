@@ -3,6 +3,7 @@
 - [공지사항 조회](#공지사항-조회)
 - [공지사항 검색](#공지사항-검색)
 - [공지사항 게시글 선택](#공지사항-게시글-선택)
+- [공지사항 게시글 선택_URL](#공지사항-게시글-선택_URL)
 
 ## 공지사항 조회
 * **URL**
@@ -392,6 +393,39 @@ http://localhost:17394/notice/posting/컴퓨터공학과/1955
 		</dd>
 	</dl>
 </div>
+```
+
+* **Error Response**<br />
+
+```
+Code: 400 BAD REQUEST
+```
+
+## 공지사항 게시글 선택_URL
+* **URL**
+
+  _/notice/url/:major/:board_no_
+
+* **Method**
+
+  `GET`
+
+*  **URL Params**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|major|사용자의 학과명|VARCHAR(30)|O|
+|board_no|공지사항 조회에서 전달받은 board_no|Int|O|
+
+* **Sample Call**
+```
+http://localhost:17394/notice/url/컴퓨터공학과/1955
+```
+
+* **Success Response**<br />
+
+```
+https://www.gachon.ac.kr/major/bbs.jsp?mode=view&boardType_seq=159&board_no=1955&approve=&secret=&answer=&branch=&searchopt=&searchword=&pageSize=10&pageNum=0
 ```
 
 * **Error Response**<br />
