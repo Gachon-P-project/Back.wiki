@@ -4,6 +4,7 @@
 - [사용자 확인 및 조회](#사용자-확인-및-조회)
 - [시간표 조회](#시간표-조회)
 - [닉네임 중복확인](#닉네임-중복확인)
+- [닉네임 수정](#닉네임-수정)
 
 ## 사용자 등록
 * **URL**
@@ -240,6 +241,47 @@ http://localhost:17394/user/nickname_chk/테스트계정이다2
 
 * 사용 불가능
 "이미 등록된 닉네임 입니다."
+```
+
+* **Error Response**<br />
+
+```
+Code: 400 BAD REQUEST
+```
+
+## 닉네임 수정
+* **URL**
+
+  _/user/nickname/update_
+
+* **Method**
+
+  `PUT`
+
+*  **Data Params**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|nickname|사용자 닉네임|VARCHAR(10)|O|
+|user_no|사용자 학번|Int|O|
+
+* **Sample Call**
+```
+http://localhost:17394/user/nickname/update
+```
+
+* **Data Input Exaple:**
+```
+{ 
+    "nickname": "닉네임수정테스트",
+    "user_no": "201739400"
+}
+```
+
+* **Success Response**<br />
+
+```
+Code: 200
 ```
 
 * **Error Response**<br />
