@@ -65,7 +65,7 @@ Content: { error : "인증 실패" }
 ## 전체 게시글 조회
 * **URL**
 
-  _/board/select/:subject/:professor_
+  _/select/:subject/:professor/:userNo_
 
 * **Method**
 
@@ -77,11 +77,12 @@ Content: { error : "인증 실패" }
 |---|---|---|---|
 |subject|과목명|VARCHAR(30)|O|
 |professor|교수명|VARCHAR(30)|O|
+|userNo|사용자학번|INT(11)|O|
 
 
 * **Sample Call**
 ```
-http://localhost:17394/board/select/컴퓨터공학개론/김진영
+http://localhost:17394/board/select/컴퓨터공학개론/김진영/201739412
 ```
 
 * **Success Response**<br />
@@ -101,7 +102,9 @@ Content:
         "subject_name": "컴퓨터공학개론",
         "professor_name": "김진영",
         "user_id": "jy11290",
-        "reply_cnt": 0
+        "reply_cnt": 0,
+        "like_cnt": 6,
+        "like_user": 1 (0 : 좋아요x, 1 : 좋아요o)
     }
 ]
 ```
@@ -222,7 +225,7 @@ Content:
     "insertId": 0,
     "serverStatus": 2,
     "warningCount": 0,
-    "message": "(Rows matched: 1  Changed: 0  Warnings: 0",
+    "message": "Rows matched: 1  Changed: 0  Warnings: 0",
     "protocol41": true,
     "changedRows": 0
 }
