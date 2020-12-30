@@ -122,7 +122,7 @@ Content: { error : "인증 실패" }
 ## 특정 게시글 조회
 * **URL**
 
-  _/board/select/:subject/:professor/search/:word_
+  _/board/select/:subject/:professor/:userNo/search/:word_
 
 * **Method**
 
@@ -134,6 +134,7 @@ Content: { error : "인증 실패" }
 |---|---|---|---|
 |subject|과목명|VARCHAR(30)|O|
 |professor|교수명|VARCHAR(30)|O|
+|userNo|사용자학번|INT(11)|O|
 |word|검색할 단어|String|O|
 
 
@@ -159,7 +160,9 @@ Content:
         "subject_name": "컴퓨터공학개론",
         "professor_name": "김진영",
         "user_id": "jy11290",
-        "reply_cnt": 0
+        "reply_cnt": 0,
+        "like_cnt": 6,
+        "like_user": 1 (0 : 좋아요x, 1 : 좋아요o)
     }
 ]
 ```
