@@ -41,7 +41,7 @@ http://localhost:17394/board/insert
     major_name : "컴퓨터공학과",
     subject_name : "컴퓨터공학개론",
     professor_name : "김진영",
-    user_id : "jy-kkkim"
+    user_no : 201739423
 }
 ```
 
