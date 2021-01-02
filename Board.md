@@ -65,7 +65,7 @@ Content: { error : "인증 실패" }
 ## 전체 게시글 조회
 * **URL**
 
-  _/select/:subject/:professor/:userNo_
+  _/board/select/:subject/:professor/:userNo_
 
 * **Method**
 
