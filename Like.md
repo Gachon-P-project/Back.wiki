@@ -25,7 +25,7 @@
 http://localhost:17394/like/insert/7/201739423
 ```
 
-* **Success Response**<br />
+* **Success Response - (공감)**<br />
 
 ```
 Code: 200
@@ -34,6 +34,21 @@ Code: 200
     "affectedRows": 1,
     "insertId": 15,
     "serverStatus": 2,
+    "warningCount": 0,
+    "message": "",
+    "protocol41": true,
+    "changedRows": 0
+}
+```
+* **Success Response - (공감취소)**<br />
+
+```
+Code: 200
+{
+    "fieldCount": 0,
+    "affectedRows": 1,
+    "insertId": 0,
+    "serverStatus": 34,
     "warningCount": 0,
     "message": "",
     "protocol41": true,
