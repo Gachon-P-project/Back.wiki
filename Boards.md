@@ -1,12 +1,12 @@
 ## 개요
 사용자가 게시판을 사용하는 삽입, 조회, 수정, 삭제 로직
-- [게시글 작성](#게시글-작성)
-- [전체 게시글 조회](#전체-게시글-조회)
-- [특정 게시글 조회](#특정-게시글-조회)
-- [게시글 수정](#게시글-수정)
-- [게시글 삭제](#게시글-삭제)
+- [게시물 작성](#게시물-작성)
+- [전체 게시물 조회](#전체-게시물-조회)
+- [특정 게시물 조회](#특정-게시물-조회)
+- [게시물 수정](#게시물-수정)
+- [게시물 삭제](#게시물-삭제)
 
-## 게시글 작성
+## 게시물 작성
 * **URL**
 
   _/boards/subject_
@@ -71,7 +71,7 @@ Code: 401 UNAUTHORIZED
 Content: { error : "인증 실패" }
 ```
 
-## 전체 게시글 조회
+## 전체 게시물 조회
 * **URL**
 
   _/boards/subject/:subject/:professor/:user_no_
@@ -129,7 +129,7 @@ Code: 401 UNAUTHORIZED
 Content: { error : "인증 실패" }
 ```
 
-## 특정 게시글 조회
+## 특정 게시물 조회
 * **URL**
 
   _/boards/subject/:subject/:professor/:user_no/:word_
@@ -171,7 +171,7 @@ Code: 401 UNAUTHORIZED
 Content: { error : "인증 실패" }
 ```
 
-## 게시글 수정
+## 게시물 수정
 * **URL**
 
   _/boards/subject_
@@ -229,7 +229,7 @@ Code: 401 UNAUTHORIZED
 Content: { error : "인증 실패" }
 ```
 
-## 게시글 삭제
+## 게시물 삭제
 * **URL**
 
   _/boards/subject_
