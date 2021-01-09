@@ -1,0 +1,277 @@
+## 개요
+사용자가 자유게시판에 게시글을 삽입, 조회, 수정, 삭제하는 로직
+- [게시글 작성](#게시글-작성)
+- [전체 게시글 조회](#전체-게시글-조회)
+- [특정 게시글 조회](#특정-게시글-조회)
+- [게시글 수정](#게시글-수정)
+- [게시글 삭제](#게시글-삭제)
+
+## 게시글 작성
+* **URL**
+
+  _/board/major_
+
+* **Method**
+
+  `POST`
+
+*  **Data Params**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|post_title|게시글 제목|VARCHAR(60)|O|
+|post_contents|게시글 내용|VARCHAR(1000)|O|
+|wrt_date|게시글 작성 시간|varchar(30)|O|
+|board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
+|major_name|학과 이름|varchar(30)|O|
+|user_no|사용자 학번|INT(11)|O|
+
+*  **Query String**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|reply_yn|댓글 사용 유무(0 : 사용안함, 1: 사용)|VARCHAR(1)|X|
+
+* **Sample Call**
+```
+http://localhost:17394/boards/major
+
+or
+
+http://localhost:17394/boards/major?reply_yn=1
+```
+
+* **Data Input Exaple:**
+```
+{ 
+    post_title : "게시글 작성 테스트 제목",
+    post_contents : "게시글 작성 테스트 내용",
+    reply_yn : "1",
+    major_name : "컴퓨터공학과",
+    user_no : 201739423
+}
+```
+
+* **Success Response**<br />
+
+```
+Code: 200
+Content: { id : 12 }
+```
+
+* **Error Response**<br />
+
+```
+Code: 400 BAD REQUEST
+Content: { error : "null 값이 존재합니다." }
+
+Code: 401 UNAUTHORIZED
+Content: { error : "인증 실패" }
+```
+## 전체 게시물 조회
+* **URL**
+
+  _/boards/major/:boardFlag/:userNo_
+
+* **Method**
+
+  `GET`
+
+*  **URL Params**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
+|user_no|사용자학번|INT(11)|O|
+
+
+* **Sample Call**
+```
+http://localhost:17394/boards/major/컴퓨터공학개론/김진영/201739423
+```
+
+* **Success Response**<br />
+
+```
+Code: 200
+Content:
+[
+    {
+        "post_no": 516,
+        "post_title": "게시글 작성 테스트 제목",
+        "post_contents": "게시글 작성 테스트 내용",
+        "wrt_date": "2021. 1. 7. 오후 12:57:03",
+        "reply_yn": "1",
+        "major_name": "컴퓨터공학과",
+        "user_no": 201739423,
+        "board_flag": "0",
+        "nickname": "dddddun",
+        "reply_cnt": 0,
+        "like_cnt": 0,
+        "like_user": 0
+    }
+]
+```
+
+* **Error Response**<br />
+
+```
+Code: 400 BAD REQUEST
+Content: { error : "null 값이 존재합니다." }
+
+Code: 401 UNAUTHORIZED
+Content: { error : "인증 실패" }
+```
+
+## 특정 게시물 조회
+* **URL**
+
+  _/boards/major/:boardFlag/:userNo/:word_
+
+* **Method**
+
+  `GET`
+
+*  **URL Params**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
+|user_no|사용자학번|INT(11)|O|
+|word|검색할 단어|String|O|
+
+
+* **Sample Call**
+```
+http://localhost:17394/boards/major/컴퓨터공학개론/김진영/201739423/테스트
+```
+
+* **Success Response**<br />
+
+```
+Code: 200
+Content:
+
+```
+
+* **Error Response**<br />
+
+```
+Code: 400 BAD REQUEST
+Content: { error : "null 값이 존재합니다." }
+
+Code: 401 UNAUTHORIZED
+Content: { error : "인증 실패" }
+```
+
+## 게시물 수정
+* **URL**
+
+  _/boards/major_
+
+* **Method**
+
+  `PUT`
+
+*  **Data Params**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|post_no|선택한 게시글의 글 번호(전체 글 조회에서 post_no으로 받은 번호)|Int|O|
+|post_title|게시글 제목|VARCHAR(60)|O|
+|post_contents|게시글 내용|VARCHAR(1000)|O|
+
+* **Data Input Exaple:**
+```
+{ 
+    "post_no" : "520"
+    "post_title" : "게시글 수정 테스트 제목",
+    "post_contents" : "게시글 수정 테스트 내용"
+}
+```
+
+* **Sample Call**
+```
+http://localhost:17394/boards/major
+```
+
+* **Success Response**<br />
+
+```
+Code: 200
+Content:
+{
+    "fieldCount": 0,
+    "affectedRows": 1,
+    "insertId": 0,
+    "serverStatus": 2,
+    "warningCount": 0,
+    "message": "Rows matched: 1  Changed: 0  Warnings: 0",
+    "protocol41": true,
+    "changedRows": 0
+}
+```
+
+* **Error Response**<br />
+
+```
+Code: 400 BAD REQUEST
+Content: { error : "null 값이 존재합니다." }
+
+Code: 401 UNAUTHORIZED
+Content: { error : "인증 실패" }
+```
+
+## 게시물 삭제
+* **URL**
+
+  _/boards/major_
+
+* **Method**
+
+  `DELETE`
+
+*  **Data Params**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|post_no|선택한 게시글의 글 번호(전체 글 조회에서 post_no으로 받은 번호)|INT(11)|O|
+
+* **Data Input Exaple:**
+```
+{ 
+    "post_no" : "520"
+}
+```
+
+* **Sample Call**
+```
+http://localhost:17394/boards/major
+```
+
+* **Success Response**<br />
+
+```
+Code: 200
+Content:
+{
+    "fieldCount": 0,
+    "affectedRows": 1,
+    "insertId": 0,
+    "serverStatus": 2,
+    "warningCount": 0,
+    "message": "",
+    "protocol41": true,
+    "changedRows": 0
+}
+```
+
+* **Error Response**<br />
+
+```
+Code: 400 BAD REQUEST
+Content: { error : "null 값이 존재합니다." }
+
+Code: 401 UNAUTHORIZED
+Content: { error : "인증 실패" }
+```
