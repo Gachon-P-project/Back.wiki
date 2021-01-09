@@ -64,6 +64,7 @@ Content: { error : "null 값이 존재합니다." }
 
 Code: 401 UNAUTHORIZED
 Content: { error : "인증 실패" }
+```
 
 ## 좋아요 수 조회
 * **URL**
