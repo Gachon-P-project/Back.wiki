@@ -1,31 +1,31 @@
 ## 개요
-게시글 공감 로직 (공감한 글의 공감 버튼을 다시 누르면 공감취소)
-- [공감/공감취소](#게시글-공감/공감취소)
+게시글 좋아요 로직 (좋아요한 글의 좋아요 버튼을 다시 누르면 좋아요 취소)
+- [좋아요/좋아요 취소](#게시글-좋아요/좋아요-취소)
+- [좋아요 수 조회](#좋아요-수-조회)
 
-
-## 게시글 공감/공감취소
+## 게시글 좋아요/좋아요 취소
 * **URL**
 
-  _/like/insert/:postNo/:userNo/:boardFlag_
+  _/likes_
 
 * **Method**
 
   `POST`
 
-*  **URL Params**
+*  **Data Params**
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|postNo|게시글 번호|INT|O|
-|userNo|사용자 학번|INT|O|
+|post_no|게시글 번호|INT|O|
+|user_no|사용자 학번|INT|O|
 |boardFlag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|O|
 
 * **Sample Call**
 ```
-http://localhost:17394/like/insert/7/201739423
+http://localhost:17394/likes
 ```
 
-* **Success Response - (공감)**<br />
+* **Success Response - (좋아요)**<br />
 
 ```
 Code: 200
@@ -40,7 +40,7 @@ Code: 200
     "changedRows": 0
 }
 ```
-* **Success Response - (공감취소)**<br />
+* **Success Response - (좋아요 취소)**<br />
 
 ```
 Code: 200
@@ -64,3 +64,44 @@ Content: { error : "null 값이 존재합니다." }
 
 Code: 401 UNAUTHORIZED
 Content: { error : "인증 실패" }
+
+## 좋아요 수 조회
+* **URL**
+
+  _/likes/:post_no_
+
+* **Method**
+
+  `GET`
+
+*  **URL Params**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|post_no|게시물 번호|Int|O|
+
+
+* **Sample Call**
+```
+http://localhost:17394/likes/519
+```
+
+* **Success Response**<br />
+
+```
+Code: 200
+Content:
+{
+    "like_cnt": 1
+}
+```
+
+* **Error Response**<br />
+
+```
+Code: 400 BAD REQUEST
+Content: { error : "null 값이 존재합니다." }
+
+Code: 401 UNAUTHORIZED
+Content: { error : "인증 실패" }
+```
