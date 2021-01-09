@@ -9,7 +9,7 @@
 ## 게시글 작성
 * **URL**
 
-  _/board/free/insert_
+  _/board/free_
 
 * **Method**
 
@@ -21,16 +21,23 @@
 |---|---|---|---|
 |post_title|게시글 제목|VARCHAR(60)|O|
 |post_contents|게시글 내용|VARCHAR(1000)|O|
-|reply_yn|댓글 사용 유무(0 : 사용안함, 1: 사용)|VARCHAR(1)|O|
-|major_name|사용자 학과|VARCHAR(30)|O|
-|subject_name|과목명(0 : 학과게시판, 1 : 자유게시판)|VARCHAR(30)|O|
-|professor_name|교수명(0 : 학과게시판, 1 : 자유게시판)|VARCHAR(30)|O|
+|wrt_date|게시글 작성 시간|varchar(30)|O|
+|board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
 |user_no|사용자 학번|INT(11)|O|
-|board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|O|
+
+*  **Query String**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|reply_yn|댓글 사용 유무(0 : 사용안함, 1: 사용)|VARCHAR(1)|X|
 
 * **Sample Call**
 ```
-http://localhost:17394/board/insert
+http://localhost:17394/boards/free
+
+or
+
+http://localhost:17394/boards/free?reply_yn=1
 ```
 
 * **Data Input Exaple:**
@@ -62,11 +69,10 @@ Content: { error : "null 값이 존재합니다." }
 Code: 401 UNAUTHORIZED
 Content: { error : "인증 실패" }
 ```
-
-## 전체 게시글 조회
+## 전체 게시물 조회
 * **URL**
 
-  _/free/select/:boardFlag/:userNo_
+  _/boards/free/:boardFlag/:userNo_
 
 * **Method**
 
@@ -76,14 +82,13 @@ Content: { error : "인증 실패" }
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|subject|과목명|VARCHAR(30)|O|
-|professor|교수명|VARCHAR(30)|O|
-|userNo|사용자학번|INT(11)|O|
+|board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
+|user_no|사용자학번|INT(11)|O|
 
 
 * **Sample Call**
 ```
-http://localhost:17394/board/select/컴퓨터공학개론/김진영/201739412
+http://localhost:17394/boards/free/컴퓨터공학개론/김진영/201739423
 ```
 
 * **Success Response**<br />
@@ -121,10 +126,10 @@ Code: 401 UNAUTHORIZED
 Content: { error : "인증 실패" }
 ```
 
-## 특정 게시글 조회
+## 특정 게시물 조회
 * **URL**
 
-  _/free/select/:boardFlag/:userNo/search/:word_
+  _/boards/free/:boardFlag/:userNo/:word_
 
 * **Method**
 
@@ -134,15 +139,14 @@ Content: { error : "인증 실패" }
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|subject|과목명|VARCHAR(30)|O|
-|professor|교수명|VARCHAR(30)|O|
-|userNo|사용자학번|INT(11)|O|
+|board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
+|user_no|사용자학번|INT(11)|O|
 |word|검색할 단어|String|O|
 
 
 * **Sample Call**
 ```
-http://localhost:17394/board/select/컴퓨터공학개론/김진영/search/게시판
+http://localhost:17394/boards/subject/컴퓨터공학개론/김진영/201739423/테스트
 ```
 
 * **Success Response**<br />
@@ -150,23 +154,7 @@ http://localhost:17394/board/select/컴퓨터공학개론/김진영/search/게�
 ```
 Code: 200
 Content:
-[
-    {
-        "post_no": 2,
-        "post_title": "게시판 연결 테스트",
-        "post_contents": "게시판 연결 테스트다.",
-        "post_like": 0,
-        "wrt_date": "2020-12-19T11:42:39.000Z",
-        "reply_yn": "1",
-        "major_name": "컴퓨터공학과",
-        "subject_name": "컴퓨터공학개론",
-        "professor_name": "김진영",
-        "user_id": "jy11290",
-        "reply_cnt": 0,
-        "like_cnt": 6,
-        "like_user": 1 (0 : 좋아요x, 1 : 좋아요o)
-    }
-]
+
 ```
 
 * **Error Response**<br />
@@ -179,44 +167,35 @@ Code: 401 UNAUTHORIZED
 Content: { error : "인증 실패" }
 ```
 
-## 게시글 수정
+## 게시물 수정
 * **URL**
 
-  _/free/update/:postNo_
+  _/boards/major_
 
 * **Method**
 
   `PUT`
 
-*  **URL Params**
-
-|이름|설명|타입|필수|
-|---|---|---|---|
-|id|선택한 게시글의 글 번호(전체 글 조회에서 post_no으로 받은 번호)|Int|O|
-
 *  **Data Params**
 
 |이름|설명|타입|필수|
 |---|---|---|---|
+|post_no|선택한 게시글의 글 번호(전체 글 조회에서 post_no으로 받은 번호)|Int|O|
 |post_title|게시글 제목|VARCHAR(60)|O|
 |post_contents|게시글 내용|VARCHAR(1000)|O|
 
 * **Data Input Exaple:**
 ```
 { 
-    "post_title" : "게시글 작성 테스트 제목",
-    "post_contents" : "게시글 작성 테스트 내용",
-    "reply_yn" : "1",
-    "major_name" : "컴퓨터공학과",
-    "subject_name" : "컴퓨터공학개론",
-    "professor_name" : "김진영",
-    "user_id" : "jy-kkkim"
+    "post_no" : "520"
+    "post_title" : "게시글 수정 테스트 제목",
+    "post_contents" : "게시글 수정 테스트 내용"
 }
 ```
 
 * **Sample Call**
 ```
-http://localhost:17394/board/update/2
+http://localhost:17394/boards/subject
 ```
 
 * **Success Response**<br />
@@ -246,24 +225,31 @@ Code: 401 UNAUTHORIZED
 Content: { error : "인증 실패" }
 ```
 
-## 게시글 삭제
+## 게시물 삭제
 * **URL**
 
-  _/free/delete/:postNo_
+  _/boards/free_
 
 * **Method**
 
   `DELETE`
 
-*  **URL Params**
+*  **Data Params**
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|id|선택한 게시글의 글 번호(전체 글 조회에서 post_no으로 받은 번호)|Int|O|
+|post_no|선택한 게시글의 글 번호(전체 글 조회에서 post_no으로 받은 번호)|INT(11)|O|
+
+* **Data Input Exaple:**
+```
+{ 
+    "post_no" : "520"
+}
+```
 
 * **Sample Call**
 ```
-http://localhost:17394/board/delete/2
+http://localhost:17394/boards/free
 ```
 
 * **Success Response**<br />
