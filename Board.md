@@ -23,9 +23,10 @@
 |post_contents|게시글 내용|VARCHAR(1000)|O|
 |reply_yn|댓글 사용 유무(0 : 사용안함, 1: 사용)|VARCHAR(1)|O|
 |major_name|사용자 학과|VARCHAR(30)|O|
-|subject_name|과목명(0 : 학과 게시판, 1 : 자유 게시판)|VARCHAR(30)|O|
-|professor_name|교수명(0 : 학과 게시판, 1 : 자유 게시판)|VARCHAR(30)|O|
-|user_id|사용자 ID|VARCHAR(20)|O|
+|subject_name|과목명(0 : 학과게시판, 1 : 자유게시판)|VARCHAR(30)|O|
+|professor_name|교수명(0 : 학과게시판, 1 : 자유게시판)|VARCHAR(30)|O|
+|user_no|사용자 학번|INT(11)|O|
+|board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|O|
 
 * **Sample Call**
 ```
@@ -92,19 +93,20 @@ Code: 200
 Content:
 [
     {
-        "post_no": 2,
-        "post_title": "게시판 연결 테스트",
-        "post_contents": "게시판 연결 테스트다.",
-        "post_like": 0,
-        "wrt_date": "2020-12-19T11:42:39.000Z",
+        "post_no": 516,
+        "post_title": "게시글 작성 테스트 제목",
+        "post_contents": "게시글 작성 테스트 내용",
+        "wrt_date": "2021. 1. 7. 오후 12:57:03",
         "reply_yn": "1",
         "major_name": "컴퓨터공학과",
         "subject_name": "컴퓨터공학개론",
         "professor_name": "김진영",
-        "user_id": "jy11290",
+        "user_no": 201739423,
+        "board_flag": "0",
+        "nickname": "dddddun",
         "reply_cnt": 0,
-        "like_cnt": 6,
-        "like_user": 1 (0 : 좋아요x, 1 : 좋아요o)
+        "like_cnt": 0,
+        "like_user": 0
     }
 ]
 ```
