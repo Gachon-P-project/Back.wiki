@@ -9,7 +9,7 @@
 ## 사용자 등록
 * **URL**
 
-  _/user/add_
+  _/users_
 
 * **Method**
 
@@ -27,13 +27,13 @@
 
 * **Sample Call**
 ```
-http://localhost:17394/user/add
+http://localhost:17394/users
 ```
 
 * **Data Input Exaple:**
 ```
 { 
-    "user_no" : 201739400,
+    "user_no" : "201700000",
     "user_id" : "user_test",
     "user_name": "테스트",
     "nickname" : "테스트계정이다",
@@ -56,7 +56,7 @@ Code: 400 BAD REQUEST
 ## 사용자 확인 및 조회
 * **URL**
 
-  _/user/info_
+  _/users/check_
 
 * **Method**
 
@@ -71,7 +71,7 @@ Code: 400 BAD REQUEST
 
 * **Sample Call**
 ```
-http://localhost:17394/user/info
+http://localhost:17394/users/check
 ```
 
 * **Data Input Exaple:**
@@ -122,7 +122,7 @@ http://localhost:17394/user/info
 ## 시간표 조회
 * **URL**
 
-  _/user/timetable/:user_no/:year/:sem_
+  _/users/timetable/:user_no/:year/:sem_
 
 * **Method**
 
@@ -216,7 +216,7 @@ Code: 400 BAD REQUEST
 ## 닉네임 중복확인
 * **URL**
 
-  _/user/nickname_chk/:nickname_
+  _/user/nickname/check/:nickname_
 
 * **Method**
 
@@ -230,7 +230,7 @@ Code: 400 BAD REQUEST
 
 * **Sample Call**
 ```
-http://localhost:17394/user/nickname_chk/테스트계정이다2
+http://localhost:17394/users/nickname/check/테스트계정이다
 ```
 
 * **Success Response**<br />
@@ -252,7 +252,7 @@ Code: 400 BAD REQUEST
 ## 닉네임 수정
 * **URL**
 
-  _/user/nickname/update_
+  _/users/nickname_
 
 * **Method**
 
@@ -267,14 +267,14 @@ Code: 400 BAD REQUEST
 
 * **Sample Call**
 ```
-http://localhost:17394/user/nickname/update
+http://localhost:17394/users/nickname
 ```
 
 * **Data Input Exaple:**
 ```
 { 
-    "nickname": "닉네임수정테스트",
-    "user_no": "201739400"
+    "nickname": "닉네임수정",
+    "user_no": "201700000"
 }
 ```
 
