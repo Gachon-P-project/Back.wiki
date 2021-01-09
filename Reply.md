@@ -1,5 +1,5 @@
 ## 개요
-게시글의 댓글을 생성, 조회, 수정, 삭제하는 로직
+게시물의 댓글을 생성, 조회, 수정, 삭제하는 로직
 - [댓글 작성](#댓글-작성)
 - [대댓글 작성](#대댓글-작성)
 - [전체 댓글 조회](#전체-댓글-조회)
@@ -11,33 +11,31 @@
 ## 댓글 작성
 * **URL**
 
-  _/reply/insert/:user/:post_
+  _/replies/subject_
 
 * **Method**
 
   `POST`
 
-*  **URL Params**
-
-|이름|설명|타입|필수|
-|---|---|---|---|
-|user|사용자 학번|Int|O|
-|post|게시글 번호|Int|O|
-
 *  **Data Params**
 
 |이름|설명|타입|필수|
 |---|---|---|---|
+|user_no|사용자 학번|Int|O|
+|post_no|게시글 번호|Int|O|
 |reply_contents|댓글 내용|VARCHAR(150)|O|
+
 
 * **Sample Call**
 ```
-http://localhost:17394/reply/insert/201739412/3
+http://localhost:17394/replies/subject
 ```
 
 * **Data Input Exaple:**
 ```
 { 
+    "user_no": "201739412",
+    "post_no": "519",
     "reply_contents" : "첫 번째 댓글입니다!!"
 }
 ```
@@ -69,7 +67,7 @@ Content: { error : "null 값이 존재합니다." }
 ## 대댓글 작성
 * **URL**
 
-  _"/insert/rereply/:userNo/:postNo/:replyNo_
+  _"/replies/subject/reply_
 
 * **Method**
 
@@ -87,17 +85,23 @@ Content: { error : "null 값이 존재합니다." }
 
 |이름|설명|타입|필수|
 |---|---|---|---|
+|user_no|사용자 학번|Int|O|
+|post_no|게시글 번호|Int|O|
+|reply_no|댓글 번호|Int|O|
 |reply_contents|댓글 내용|VARCHAR(150)|O|
 
 * **Sample Call**
 ```
-http://localhost:17394/reply/insert/rereply/201739412/3/8
+http://localhost:17394/replies/subject/reply
 ```
 
 * **Data Input Exaple:**
 ```
 { 
-    "reply_contents" : "대댓글입니다!!"
+    "user_no": "201739412",
+    "post_no": "519",
+    "reply_no": "173",
+    "reply_contents": "첫 번째 대댓글입니다!!"
 }
 ```
 
@@ -128,7 +132,7 @@ Content: { error : "null 값이 존재합니다." }
 ## 전체 댓글 조회
 * **URL**
 
-  _/reply/read/:post_
+  _/replies/subject/:post_no_
 
 * **Method**
 
@@ -138,11 +142,11 @@ Content: { error : "null 값이 존재합니다." }
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|post|게시글 번호|Int|O|
+|post_no|게시글 번호|Int|O|
 
 * **Sample Call**
 ```
-http://localhost:17394/reply/read/3
+http://localhost:17394/replies/subject/519
 ```
 
 * **Success Response**<br />
@@ -152,12 +156,15 @@ Code: 200
 Content: 
 [
     {
-        "reply_no": 4,
+        "reply_no": 173,
         "reply_contents": "첫 번째 댓글입니다!!",
-        "wrt_date": "2020-12-19T15:35:57.000Z",
-        "reply_like": 0,
-        "user_id": "jy11290",
-        "post_no": 3
+        "wrt_date": "2021-1-10 0:10:25",
+        "user_no": 201739412,
+        "post_no": 519,
+        "depth": 0,
+        "bundle_id": 1,
+        "is_deleted": 0,
+        "nickname": "킹왕짱123"
     }
 ]
 ```
@@ -287,21 +294,28 @@ Content: { error : "null 값이 존재합니다." }
 ## 댓글 삭제
 * **URL**
 
-  _/reply/delete/:bundleId_
+  _/replies/subject_
 
 * **Method**
 
   `DELETE`
 
-*  **URL Params**
+*  **Data Params**
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|bundleId|그룹아이디(댓글과 대댓글을 그루핑하는 값)|Int|O|
+|bundle_id|그룹아이디(댓글과 대댓글을 그루핑하는 값)|Int|O|
+
+* **Data Input Exaple:**
+```
+{ 
+    "bundle_id": "173"
+}
+```
 
 * **Sample Call**
 ```
-http://localhost:17394/reply/delete/26
+http://localhost:17394/replies/subject
 ```
 
 * **Success Response**<br />
@@ -331,21 +345,28 @@ Content: { error : "null 값이 존재합니다." }
 ## 대댓글 삭제
 * **URL**
 
-  _/reply/delete/rereply/:replyNo_
+  _/replies/subject/reply_
 
 * **Method**
 
   `DELETE`
 
-*  **URL Params**
+*  **Data Params**
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|replyNo|댓글 번호|Int|O|
+|reply_no|댓글 번호|Int|O|
+
+* **Data Input Exaple:**
+```
+{ 
+    "reply_no": "174"
+}
+```
 
 * **Sample Call**
 ```
-http://localhost:17394/reply/delete/rereply/5
+http://localhost:17394/replies/subject/reply
 ```
 
 * **Success Response**<br />
