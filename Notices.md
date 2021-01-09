@@ -2,8 +2,8 @@
 학과 공지사항을 조회, 검색하는 로직
 - [공지사항 조회](#공지사항-조회)
 - [공지사항 검색](#공지사항-검색)
-- [공지사항 게시글 선택](#공지사항-게시글-선택)
-- [공지사항 게시글 선택_URL](#공지사항-게시글-선택_URL)
+- [공지사항 게시물 선택](#공지사항-게시물-선택)
+- [공지사항 게시물 선택_URL](#공지사항-게시물-선택_URL)
 
 ## 공지사항 조회
 * **URL**
@@ -229,7 +229,7 @@ Code: 400 BAD REQUEST
 Content: { error : "null 값이 존재합니다." }
 ```
 
-## 공지사항 게시글 선택
+## 공지사항 게시물 선택
 * **URL**
 
   _/notices/posting/:major/:board_no_
@@ -401,7 +401,7 @@ http://localhost:17394/notices/posting/컴퓨터공학과/1955
 Code: 400 BAD REQUEST
 ```
 
-## 공지사항 게시글 선택_URL
+## 공지사항 게시물 선택_URL
 * **URL**
 
   _/notices/posting/url/:major/:board_no_
