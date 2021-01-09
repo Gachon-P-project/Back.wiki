@@ -8,7 +8,7 @@
 ## 공지사항 조회
 * **URL**
 
-  _/notice/read/:pageNum/:major_
+  _/notices/list/:page_num/:major_
 
 * **Method**
 
@@ -18,12 +18,12 @@
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|pageNum|가져올 페이지 번호(0부터 시작)|Int|O|
+|page_num|가져올 페이지 번호(0부터 시작)|Int|O|
 |major|사용자의 학과명|VARCHAR(30)|O|
 
 * **Sample Call**
 ```
-http://localhost:17394/notice/read/0/컴퓨터공학과
+http://localhost:17394/notices/list/0/컴퓨터공학과
 ```
 
 * **Success Response**<br />
@@ -152,7 +152,7 @@ Content: { error : "null 값이 존재합니다." }
 ## 공지사항 검색
 * **URL**
 
-  _/notice/read/:pageNum/:major/:search_
+  _/notices/list/:page_num/:major/:search_
 
 * **Method**
 
@@ -162,13 +162,13 @@ Content: { error : "null 값이 존재합니다." }
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|pageNum|가져올 페이지 번호(0부터 시작)|Int|O|
+|page_num|가져올 페이지 번호(0부터 시작)|Int|O|
 |major|사용자의 학과명|VARCHAR(30)|O|
 |search|검색할 단어|String|O|
 
 * **Sample Call**
 ```
-http://localhost:17394/notice/read/0/컴퓨터공학과/코로나
+http://localhost:17394/notices/list/0/컴퓨터공학과/코로나
 ```
 
 * **Success Response**<br />
@@ -232,7 +232,7 @@ Content: { error : "null 값이 존재합니다." }
 ## 공지사항 게시글 선택
 * **URL**
 
-  _/notice/posting/:major/:board_no_
+  _/notices/posting/:major/:board_no_
 
 * **Method**
 
@@ -247,7 +247,7 @@ Content: { error : "null 값이 존재합니다." }
 
 * **Sample Call**
 ```
-http://localhost:17394/notice/posting/컴퓨터공학과/1955
+http://localhost:17394/notices/posting/컴퓨터공학과/1955
 ```
 
 * **Success Response**<br />
@@ -404,7 +404,7 @@ Code: 400 BAD REQUEST
 ## 공지사항 게시글 선택_URL
 * **URL**
 
-  _/notice/url/:major/:board_no_
+  _/notices/posting/url/:major/:board_no_
 
 * **Method**
 
@@ -419,7 +419,7 @@ Code: 400 BAD REQUEST
 
 * **Sample Call**
 ```
-http://localhost:17394/notice/url/컴퓨터공학과/1955
+http://localhost:17394/notices/posting/url/컴퓨터공학과/1955
 ```
 
 * **Success Response**<br />
