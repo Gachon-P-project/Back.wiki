@@ -6,7 +6,7 @@
 ## 게시글 공감/공감취소
 * **URL**
 
-  _/like/insert/:postNo/:userNo_
+  _/like/insert/:postNo/:userNo/:boardFlag_
 
 * **Method**
 
@@ -18,7 +18,7 @@
 |---|---|---|---|
 |postNo|게시글 번호|INT|O|
 |userNo|사용자 학번|INT|O|
-
+|boardFlag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|O|
 
 * **Sample Call**
 ```
