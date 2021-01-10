@@ -20,6 +20,15 @@
 |user_no|사용자 학번|INT|O|
 |board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|O|
 
+* **Data Input Saple**
+```
+{ 
+    "post_no": "519",
+    "user_no": "201739412",
+    "board_flag": "1"
+}
+```
+
 * **Sample Call**
 ```
 http://localhost:17394/likes
