@@ -83,6 +83,8 @@ Content: { error : "null 값이 존재합니다." }
 |reply_no|댓글 번호|Int|O|
 |reply_contents|댓글 내용|VARCHAR(150)|O|
 |wrt_date|게시글 작성일|VARCHAR|O|
+|depth|댓글/답글 여부(0:댓글 1:답글)|Int|O|
+|bundle_id|그룹아이디(댓글과 대댓글을 그루핑하는 값)|Int|O|
 
 * **Sample Call**
 ```
