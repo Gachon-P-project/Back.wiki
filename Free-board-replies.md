@@ -290,7 +290,7 @@ Content: { error : "null 값이 존재합니다." }
 ## 댓글 삭제
 * **URL**
 
-  _/replies/free_
+  _/replies/free/:bundle_id_
 
 * **Method**
 
@@ -302,16 +302,9 @@ Content: { error : "null 값이 존재합니다." }
 |---|---|---|---|
 |bundle_id|그룹아이디(댓글과 대댓글을 그루핑하는 값)|Int|O|
 
-* **Data Input Exaple:**
-```
-{ 
-    "bundle_id": "173"
-}
-```
-
 * **Sample Call**
 ```
-http://localhost:17394/replies/free
+http://localhost:17394/replies/free/52
 ```
 
 * **Success Response**<br />
@@ -341,7 +334,7 @@ Content: { error : "null 값이 존재합니다." }
 ## 대댓글 삭제
 * **URL**
 
-  _/replies/free/reply_
+  _/replies/free/reply/:reply_no_
 
 * **Method**
 
@@ -353,16 +346,9 @@ Content: { error : "null 값이 존재합니다." }
 |---|---|---|---|
 |reply_no|댓글 번호|Int|O|
 
-* **Data Input Exaple:**
-```
-{ 
-    "reply_no": "174"
-}
-```
-
 * **Sample Call**
 ```
-http://localhost:17394/replies/subject/reply
+http://localhost:17394/replies/free/reply/11
 ```
 
 * **Success Response**<br />
