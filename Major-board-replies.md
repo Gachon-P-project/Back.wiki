@@ -68,7 +68,7 @@ Content: { error : "null 값이 존재합니다." }
 ## 대댓글 작성
 * **URL**
 
-  _/replies/major/rereply_
+  _/replies/major/reply_
 
 * **Method**
 
@@ -89,7 +89,7 @@ Content: { error : "null 값이 존재합니다." }
 
 * **Sample Call**
 ```
-http://localhost:17394/replies/major/rereply
+http://localhost:17394/replies/major/reply
 ```
 
 * **Data Input Exaple:**
@@ -233,7 +233,7 @@ Content: { error : "null 값이 존재합니다." }
 ## 대댓글 수정
 * **URL**
 
-  _/reply/update/rereply/:id_
+  _/reply/update/reply/:id_
 
 * **Method**
 
@@ -253,7 +253,7 @@ Content: { error : "null 값이 존재합니다." }
 
 * **Sample Call**
 ```
-http://localhost:17394/reply/update/rereply/3
+http://localhost:17394/reply/update/reply/3
 ```
 
 * **Data Input Exaple:**
@@ -342,7 +342,7 @@ Content: { error : "null 값이 존재합니다." }
 ## 대댓글 삭제
 * **URL**
 
-  _/replies/major/rereply_
+  _/replies/major/reply_
 
 * **Method**
 
