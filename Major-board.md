@@ -71,7 +71,7 @@ Content: { error : "인증 실패" }
 ## 전체 게시물 조회
 * **URL**
 
-  _/boards/major/:boardFlag/:userNo_
+  _/board/major/:board_flag/:user_no/:major_
 
 * **Method**
 
@@ -87,7 +87,7 @@ Content: { error : "인증 실패" }
 
 * **Sample Call**
 ```
-http://localhost:17394/boards/major/컴퓨터공학개론/김진영/201739423
+http://localhost:17394/boards/major/2/201739423/컴퓨터공학과
 ```
 
 * **Success Response**<br />
@@ -126,7 +126,7 @@ Content: { error : "인증 실패" }
 ## 특정 게시물 조회
 * **URL**
 
-  _/boards/major/:boardFlag/:userNo/:word_
+  _/boards/major/:board_flag/:user_no/:major/:word_
 
 * **Method**
 
@@ -143,7 +143,7 @@ Content: { error : "인증 실패" }
 
 * **Sample Call**
 ```
-http://localhost:17394/boards/major/컴퓨터공학개론/김진영/201739423/테스트
+http://localhost:17394/boards/major/2/201739423/컴퓨터공학과/검색단어
 ```
 
 * **Success Response**<br />
