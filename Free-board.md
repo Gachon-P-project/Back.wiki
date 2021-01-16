@@ -72,7 +72,7 @@ Content: { error : "인증 실패" }
 ## 전체 게시물 조회
 * **URL**
 
-  _/boards/free/:boardFlag/:userNo_
+  _/boards/free/:boardFlag/:userNo/:page_num_
 
 * **Method**
 
@@ -84,11 +84,12 @@ Content: { error : "인증 실패" }
 |---|---|---|---|
 |board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
 |user_no|사용자학번|INT(11)|O|
+|page_num|가져올 페이지 번호(0부터 시작)|INT(11)|O|
 
 
 * **Sample Call**
 ```
-http://localhost:17394/boards/free/컴퓨터공학개론/김진영/201739423
+http://localhost:17394/boards/free/1/201739412/0
 ```
 
 * **Success Response**<br />
@@ -129,7 +130,7 @@ Content: { error : "인증 실패" }
 ## 특정 게시물 조회
 * **URL**
 
-  _/boards/free/:boardFlag/:userNo/:word_
+  _/boards/free/:boardFlag/:userNo/:word/:page_num_
 
 * **Method**
 
@@ -142,11 +143,12 @@ Content: { error : "인증 실패" }
 |board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
 |user_no|사용자학번|INT(11)|O|
 |word|검색할 단어|String|O|
+|page_num|가져올 페이지 번호(0부터 시작)|INT(11)|O|
 
 
 * **Sample Call**
 ```
-http://localhost:17394/boards/subject/컴퓨터공학개론/김진영/201739423/테스트
+http://localhost:17394/boards/free/1/201739412/test/0
 ```
 
 * **Success Response**<br />
