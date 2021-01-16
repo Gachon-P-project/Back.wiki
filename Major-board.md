@@ -1,15 +1,15 @@
 ## 개요
 사용자가 자유게시판에 게시글을 삽입, 조회, 수정, 삭제하는 로직
-- [게시글 작성](#게시글-작성)
-- [전체 게시글 조회](#전체-게시글-조회)
-- [특정 게시글 조회](#특정-게시글-조회)
-- [게시글 수정](#게시글-수정)
-- [게시글 삭제](#게시글-삭제)
+- [게시물 작성](#게시물-작성)
+- [전체 게시물 조회](#전체-게시물-조회)
+- [특정 게시물 조회](#특정-게시물-조회)
+- [게시물 수정](#게시물-수정)
+- [게시물 삭제](#게시물-삭제)
 
-## 게시글 작성
+## 게시물 작성
 * **URL**
 
-  _/board/major_
+  _/boards/major_
 
 * **Method**
 
@@ -21,8 +21,6 @@
 |---|---|---|---|
 |post_title|게시글 제목|VARCHAR(60)|O|
 |post_contents|게시글 내용|VARCHAR(1000)|O|
-|wrt_date|게시글 작성 시간|varchar(30)|O|
-|board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
 |major_name|학과 이름|varchar(30)|O|
 |user_no|사용자 학번|INT(11)|O|
 
@@ -44,11 +42,10 @@ http://localhost:17394/boards/major?reply_yn=1
 * **Data Input Exaple:**
 ```
 { 
-    post_title : "게시글 작성 테스트 제목",
-    post_contents : "게시글 작성 테스트 내용",
-    reply_yn : "1",
-    major_name : "컴퓨터공학과",
-    user_no : 201739423
+    "post_title" : "게시글 작성 테스트 제목",
+    "post_contents" : "게시글 작성 테스트 내용",
+    "major_name" : "컴퓨터공학과",
+    "user_no" : "201739412"
 }
 ```
 
@@ -71,7 +68,7 @@ Content: { error : "인증 실패" }
 ## 전체 게시물 조회
 * **URL**
 
-  _/board/major/:board_flag/:user_no/:major_
+  _/boards/major/:board_flag/:user_no/:major/:page_num_
 
 * **Method**
 
@@ -83,11 +80,13 @@ Content: { error : "인증 실패" }
 |---|---|---|---|
 |board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
 |user_no|사용자학번|INT(11)|O|
+|major|학과 이름|varchar(30)|O|
+|page_num|가져올 페이지 번호(0부터 시작)|INT(11)|O|
 
 
 * **Sample Call**
 ```
-http://localhost:17394/boards/major/2/201739423/컴퓨터공학과
+http://localhost:17394/boards/major/2/201739412/컴퓨터공학과/0
 ```
 
 * **Success Response**<br />
@@ -126,7 +125,7 @@ Content: { error : "인증 실패" }
 ## 특정 게시물 조회
 * **URL**
 
-  _/boards/major/:board_flag/:user_no/:major/:word_
+  _/boards/major/:board_flag/:user_no/:major/:word/:page_num_
 
 * **Method**
 
@@ -138,12 +137,14 @@ Content: { error : "인증 실패" }
 |---|---|---|---|
 |board_flag|게시판 종류(0 : 과목게시판, 1 : 자유게시판, 2 : 학과게시판)|INT(11)|O|
 |user_no|사용자학번|INT(11)|O|
+|major|학과 이름|varchar(30)|O|
 |word|검색할 단어|String|O|
+|page_num|가져올 페이지 번호(0부터 시작)|INT(11)|O|
 
 
 * **Sample Call**
 ```
-http://localhost:17394/boards/major/2/201739423/컴퓨터공학과/검색단어
+http://localhost:17394/boards/major/2/201739412/컴퓨터공학과/테스트/0
 ```
 
 * **Success Response**<br />
