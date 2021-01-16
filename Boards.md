@@ -74,7 +74,7 @@ Content: { error : "인증 실패" }
 ## 전체 게시물 조회
 * **URL**
 
-  _/boards/subject/:subject/:professor/:user_no_
+  _/boards/subject/:subject/:professor/:user_no/:page_num_
 
 * **Method**
 
@@ -87,11 +87,12 @@ Content: { error : "인증 실패" }
 |subject|과목명|VARCHAR(30)|O|
 |professor|교수명|VARCHAR(30)|O|
 |user_no|사용자학번|INT(11)|O|
+|page_num|가져올 페이지 번호(0부터 시작)|INT(11)|O|
 
 
 * **Sample Call**
 ```
-http://localhost:17394/boards/subject/컴퓨터공학개론/김진영/201739412
+http://localhost:17394/boards/subject/서버프로그래밍/오기욱/201739412/0
 ```
 
 * **Success Response**<br />
@@ -132,7 +133,7 @@ Content: { error : "인증 실패" }
 ## 특정 게시물 조회
 * **URL**
 
-  _/boards/subject/:subject/:professor/:user_no/:word_
+  _/boards/subject/:subject/:professor/:user_no/:word/:page_num_
 
 * **Method**
 
@@ -146,11 +147,12 @@ Content: { error : "인증 실패" }
 |professor|교수명|VARCHAR(30)|O|
 |user_no|사용자학번|INT(11)|O|
 |word|검색할 단어|String|O|
+|page_num|가져올 페이지 번호(0부터 시작)|INT(11)|O|
 
 
 * **Sample Call**
 ```
-http://localhost:17394/boards/subject/컴퓨터공학개론/김진영/201739412/테스트
+http://localhost:17394/boards/subject/서버프로그래밍/오기욱/201739412/테스트/2
 ```
 
 * **Success Response**<br />
