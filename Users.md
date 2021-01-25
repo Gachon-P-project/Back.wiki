@@ -289,3 +289,62 @@ Code: 200
 ```
 Code: 400 BAD REQUEST
 ```
+
+## 수업 URL 조회
+* **URL**
+
+  _/users/subject-url_
+
+* **Method**
+
+  `POST`
+
+*  **Data Params**
+
+|이름|설명|타입|필수|
+|---|---|---|---|
+|subject|수업 이름|VARCHAR(70)|O|
+|professor|교수 이름|VARCHAR(30)|O|
+
+* **Sample Call**
+```
+http://localhost:17394/users/subject-url
+```
+
+* **Data Input Exaple:**
+```
+[
+    {
+        "subject" : "모바일웹",
+        "professor" : "최진우"
+    },
+    {
+        "subject" : "ERP프로젝트",
+        "professor" : "이영호"
+    }
+]
+
+```
+
+* **Success Response**<br />
+
+```
+[
+    {
+        "subject": "모바일웹",
+        "professor": "최진우",
+        "url": "http://gachon.webex.com/meet/jwchoi"
+    },
+    {
+        "subject": "ERP프로젝트",
+        "professor": "이영호",
+        "url": "http://gachon.webex.com/meet/lyh"
+    }
+]
+```
+
+* **Error Response**<br />
+
+```
+Code: 400 BAD REQUEST
+```
