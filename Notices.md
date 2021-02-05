@@ -247,7 +247,7 @@ Content: { error : "null 값이 존재합니다." }
 
 * **Sample Call**
 ```
-http://localhost:17394/notices/posting/컴퓨터공학과/1955
+http://localhost:17394/notices/posting/컴퓨터공학과/1934
 ```
 
 * **Success Response**<br />
@@ -298,6 +298,17 @@ http://localhost:17394/notices/posting/컴퓨터공학과/1955
 ```
 Code: 400 BAD REQUEST
 ```
+
+- **Warning**
+> 아래 기재된 학과는 response form이 다름
+   - AI·소프트웨어학과
+   - 글로벌경영학트랙
+   - 자유전공학과
+   - 첨단의료기기학과
+   - 게임·영상학과
+   - 디스플레이학과
+   - 미래자동차학과
+
 
 ## 공지사항 게시물 선택_URL
 * **URL**
