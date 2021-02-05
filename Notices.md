@@ -253,146 +253,267 @@ http://localhost:17394/notices/posting/컴퓨터공학과/1955
 * **Success Response**<br />
 
 ```
-<table>
-	<caption>상세보기</caption>
-	<colgroup>
-		<col>
-		</col>
-		<col>
-		</col>
-		<col>
-		</col>
-		<col>
-		</col>
-	</colgroup>
-	<tbody>
-		<tr>
-			<th>제목</th>
-			<td>
+<tbody>
+	<tr>
+		<th scope="row" class="th">첨부파일</th>
+		<td colspan="3" class="td">
 
-				2020학년도 창의NTree 미참석자 과제제출
-			</td>
-		</tr>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="4" class="text">
 
-		<tr>
-			<th>작성자</th>
-			<td>
-				컴퓨터공학과
+			<p class="0"
+				style="margin-right:5.0pt;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:17.0pt">2020-</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:17.0pt">전기 졸업대상자</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:17.0pt">(</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:17.0pt">합격자</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:17.0pt">, </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:17.0pt">불합격자</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:17.0pt">) </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:17.0pt">안내문</span>
+			</p>
+			<p class="0" style="margin-right:5pt;word-break:keep-all;font-weight:bold;font-size:6pt">   <o:p></o:p>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:14.0pt">1. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:14.0pt">졸업 합격자</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">   </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">가</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">학위수여식일자</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">: 2021.02.25. (</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">학위증 등 증명서 일자 </span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">2021.02.22.)</span>
+			</p>
+			<p class="0"
+				style="margin-left:34.8pt;margin-right:5.0pt;text-indent:-34.8pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">   </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">나</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;letter-spacing:-0.1pt;font-size:11.0pt">코로나</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:-0.1pt;mso-text-raise:0pt;font-size:11.0pt">19 </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;letter-spacing:-0.1pt;font-size:11.0pt">정부 지침에 따라 변경이 발생되고 있어서</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:-0.1pt;mso-text-raise:0pt;font-size:11.0pt">, </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;letter-spacing:-0.1pt;font-size:11.0pt">관련 사항은 학교 홈페이지 공지사항을 확인 </span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">     </span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:14.0pt">2. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:14.0pt">졸업 불합격자</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">   </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">가</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">학점미달자 </span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">: </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">학점당 등록금 납부</span>
+			</p>
+			<p class="0" style="margin-right:5pt;word-break:keep-all">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">     </span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">- </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">계절학기</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">: </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">정규학기 수강자만 수강가능하며 계절학기 수강성적까지 반영하여                                    졸업사정 </span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">(</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">휴학중일 경우 계절학기 수강불가</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">)</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">     </span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">- </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">학점당 등록자는 수강포기 대상이 아님</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">(</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt;color:#ff0000">수강포기 시 등록금 환불대상이 아님을 유의바람</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">)</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">   </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">나</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">졸업인증탈락자</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">(</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">해당학과</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">) </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">및 외국어졸업인증</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">(</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">전체학과</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">)</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">      </span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">- </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">다음 학기 졸업인증 신청서를 인증결과물과 함께 학과사무실에 제출</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt"> </span><span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">       </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-hansi-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt">※ </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%">외국어졸업미인증자는 국제어학원팀</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt">(</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%">연락처 내선 </span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt">5466, 5640)</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%">에 확인 후 외국어 인증 서류 제출</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">  </span><span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt"> </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">다</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">졸업논문 탈락자</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">(</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">해당학과</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">)</span><span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt"> </span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">      </span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">- </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">학과에 다음학기 졸업시험 일정을 확인하고 졸업논문</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">(</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">시험</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">, </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">작품</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">, </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">프로젝트 등</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">)</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">에 응시</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">   </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">라</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">졸업학점은 완료</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">, </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">졸업인증 미인증 또는 졸업논문탈락으로 최종 탈락한 학생</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">      </span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">- </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">수강신청 미대상으로 등록대상이 아님</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">, </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">수강신청 불가</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">  </span><span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt"> </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">마</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">미등록 휴학 </span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">: 2021.2.28. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">까지</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-size:11.0pt">, </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">학기초과자는 등록휴학 불가</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">   </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">바</span><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">. </span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">기</span><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">타 유의사항</span>
+			</p>
+			<p class="0"
+				style="margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-size:11.0pt">      </span><u><span lang="EN-US" style="mso-fareast-font-family:굴림;font-family:굴림;mso-ascii-font-family:굴림;mso-font-width:95%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt;color:#ff0000">* </span></u><u><span style="font-family:굴림;mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt;color:#ff0000">재학년한 만료로 제적되는 일이 없도록 매학기 잔여학기를 반드시 확인바람</span></u>
+			</p>
+			<p class="0"
+				style="line-height:150%;margin-right:5.0pt;tab-stops:left blank 0fpt left blank 30.0pt left blank 60.0pt left blank 90.0pt left blank 120.0pt left blank 150.0pt left blank 180.0pt left blank 210.0pt left blank 240.0pt left blank 270.0pt left blank 300.0pt left blank 330.0pt left blank 360.0pt left blank 390.0pt left blank 420.0pt left blank 450.0pt left blank 480.0pt left blank 510.0pt left blank 540.0pt left blank 570.0pt left blank 600.0pt left blank 630.0pt left blank 660.0pt left blank 690.0pt left blank 720.0pt left blank 750.0pt left blank 780.0pt left blank 810.0pt left blank 840.0pt left blank 870.0pt left blank 900.0pt left blank 930.0pt left blank 960.0pt left blank 990.0pt left blank 1020.0pt left blank 1050.0pt left blank 1080.0pt left blank 1110.0pt left blank 1140.0pt left blank 1170.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt;mso-font-width:95%;font-size:11.0pt">
+				<span lang="EN-US" style="mso-fareast-font-family:굴림;mso-font-width:95%;font-weight:bold;font-size:11.0pt">       </span>
+			</p>
+			<table
+				style="border-collapse:collapse;table-layout:fixed;border-top:none;border-left:none;border-bottom:none;border-right:none;mso-table-overlap:never">
+				<tbody>
+					<tr>
+						<td style="width:109.56pt;height:30.48pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt;background:#b3c5f3"
+							valign="middle">
+							<p class="0"
+								style="text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">졸업탈락사유</span>
+							</p>
+						</td>
+						<td style="width:52.96pt;height:30.48pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt;background:#b3c5f3"
+							valign="middle">
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">수강신청</span>
+							</p>
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">대상</span></p>
+						</td>
+						<td style="width:52.96pt;height:30.48pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt;background:#b3c5f3"
+							valign="middle">
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">수강포기</span>
+							</p>
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">대상</span></p>
+						</td>
+						<td style="width:52.96pt;height:30.48pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt;background:#b3c5f3"
+							valign="middle">
+							<p class="0"
+								style="text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">등록대상</span>
+							</p>
+						</td>
+						<td style="width:52.96pt;height:30.48pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt;background:#b3c5f3"
+							valign="middle">
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">휴학가능대상</span>
+							</p>
+						</td>
+						<td style="width:75.60pt;height:30.48pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt;background:#b3c5f3"
+							valign="middle">
+							<p class="0"
+								style="text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">휴학신청기간</span>
+							</p>
+						</td>
+						<td style="width:103.90pt;height:30.48pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt;background:#b3c5f3"
+							valign="middle">
+							<p class="0"
+								style="text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">참고사항</span>
+							</p>
+						</td>
+					</tr>
+					<tr>
+						<td style="width:109.56pt;height:50.07pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt;background:#fddfc7"
+							valign="middle">
+							<p class="0"
+								style="text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">졸업학점 미달자</span>
+							</p>
+						</td>
+						<td style="width:52.96pt;height:50.07pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;mso-hansi-font-family:굴림체;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold">○</span>
+							</p>
+						</td>
+						<td style="width:52.96pt;height:50.07pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span lang="EN-US" style="mso-fareast-font-family:굴림체;font-family:굴림체;mso-ascii-font-family:굴림체;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">×</span>
+							</p>
+						</td>
+						<td style="width:52.96pt;height:50.07pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;mso-hansi-font-family:굴림체;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold">○</span>
+							</p>
+						</td>
+						<td style="width:52.96pt;height:50.07pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;mso-hansi-font-family:굴림체;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold">○</span>
+							</p>
+						</td>
+						<td style="width:75.60pt;height:50.07pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0"
+								style="text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-size:9.0pt">미등록 휴학기간에 휴학</span>
+							</p>
+						</td>
+						<td style="width:103.90pt;height:50.07pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0" style="line-height:130%;word-break:keep-all">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-size:9.0pt">수강정정기간 이후 홈페이지에서 고지서  출력</span><span lang="EN-US" style="mso-fareast-font-family:굴림체;font-family:굴림체;mso-ascii-font-family:굴림체;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-size:9.0pt">, </span><span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-size:9.0pt">학점 당 등록금 납부</span>
+							</p>
+						</td>
+					</tr>
+					<tr>
+						<td style="width:109.56pt;height:61.80pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt;background:#fddfc7"
+							valign="middle">
+							<p class="0"
+								style="text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">졸업학점은 완료</span><span lang="EN-US" style="mso-fareast-font-family:굴림체;font-family:굴림체;mso-ascii-font-family:굴림체;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold">,</span>
+							</p>
+							<p class="0"
+								style="text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-weight:bold">졸업인증 탈락 또는 졸업논문 탈락자</span>
+							</p>
+						</td>
+						<td style="width:52.96pt;height:61.80pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span lang="EN-US" style="mso-fareast-font-family:굴림체;font-family:굴림체;mso-ascii-font-family:굴림체;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">×</span>
+							</p>
+						</td>
+						<td style="width:52.96pt;height:61.80pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span lang="EN-US" style="mso-fareast-font-family:굴림체;font-family:굴림체;mso-ascii-font-family:굴림체;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">×</span>
+							</p>
+						</td>
+						<td style="width:52.96pt;height:61.80pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0"
+								style="line-height:120%;text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span lang="EN-US" style="mso-fareast-font-family:굴림체;font-family:굴림체;mso-ascii-font-family:굴림체;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold;font-size:11.0pt">×</span>
+							</p>
+						</td>
+						<td style="width:52.96pt;height:61.80pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0"
+								style="text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;mso-hansi-font-family:굴림체;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-weight:bold">○</span>
+							</p>
+						</td>
+						<td style="width:75.60pt;height:61.80pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0"
+								style="text-align:center;word-break:keep-all;tab-stops:left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 0fpt left blank 40.0pt left blank 80.0pt left blank 120.0pt left blank 160.0pt left blank 200.0pt left blank 240.0pt left blank 280.0pt left blank 320.0pt left blank 360.0pt left blank 400.0pt left blank 440.0pt left blank 480.0pt left blank 520.0pt left blank 560.0pt left blank 600.0pt left blank 640.0pt left blank 680.0pt left blank 720.0pt left blank 760.0pt left blank 800.0pt left blank 840.0pt left blank 880.0pt left blank 920.0pt left blank 960.0pt left blank 1000.0pt left blank 1040.0pt left blank 1080.0pt left blank 1120.0pt left blank 1160.0pt left blank 1200.0pt left blank 1240.0pt;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-size:9.0pt">미등록 휴학기간에 휴학</span>
+							</p>
+						</td>
+						<td style="width:103.90pt;height:61.80pt;padding:1.41pt 5.10pt 1.41pt 5.10pt;border-top:solid #000000 0.28pt;border-left:solid #000000 0.28pt;border-bottom:solid #000000 0.28pt;border-right:solid #000000 0.28pt"
+							valign="middle">
+							<p class="0" style="line-height:130%;word-break:keep-all">
+								<span style="font-family:굴림체;mso-fareast-font-family:굴림체;font-size:9.0pt">졸업학점 완료자는 수강 및 등록대상 아님</span>
+							</p>
+						</td>
+					</tr>
+				</tbody>
+			</table>
 
-			</td>
-			<th>조회수</th>
-			<td> 109</td>
-		</tr>
-		<tr>
-			<th>작성일</th>
-			<td>
-
-				2020-12-11 14:14:49
-
-			</td>
-		</tr>
-
-
-
-
-
-
-
-
-
-		<tr>
-			<th>댓글 수</th>
-			<td> 0</td>
-		</tr>
-
-
-
-
-
-		<tr>
-			<th>첨부파일</th>
-			<td>
-
-			</td>
-		</tr>
-
-
-		<tr>
-			<td>
-
-				<span>가</span><span>. </span><span>“</span><span>창의 </span><span>NTree” </span><span>미대상자</span><span>: 20</span><span>학번 이전 학생</span><span>, </span><span>외국인 학생\</span><span></span>
-				<p><span></span><span>나</span><span>. </span><u><span>처리방안</span></u><u><span>: 담당교수에게 </span></u><u><span>개별 과제 안내 및 채점하여 성적 반영</span></u>
-				</p>
-				<p><span></span></p>
-				<table>
-					<tbody>
-						<tr>
-							<td>
-								<p><span>구분</span></p>
-							</td>
-							<td>
-								<p><span>세부 내용</span></p>
-							</td>
-							<td>
-								<p><span>담당자</span></p>
-							</td>
-						</tr>
-						<tr>
-							<td>
-								<p><span>20</span><span>학번 이전 학생</span></p>
-							</td>
-							<td>
-								<p><span>- </span>독후감 <span>1</span>편</p>
-							</td>
-							<td>
-								<p>과목 담당 교수</p>
-							</td>
-						</tr>
-						<tr>
-							<td>
-								<p><span>정원외 외국인 학생</span></p>
-							</td>
-							<td>
-								<p><span>- </span>학교<span>, </span>학과 소개 자료<span>(PPT, 10</span>장 내외<span>) </span>작성
-								</p>
-							</td>
-							<td>
-								<p><span>과목 담당 교수</span></p>
-							</td>
-						</tr>
-					</tbody>
-				</table>
-				<p> </p>
-				<p> </p>
-				<p> </p>
-				<p> </p>
-
-			</td>
-		</tr>
-
-	</tbody>
-</table>
-
-<div>
-	<dl>
-		<dt>이전글</dt>
-		<dd>
-			<a
-				href="bbs.jsp?mode=view&amp;boardType_seq=159&amp;board_no=1956&amp;approve=&amp;secret=&amp;answer=&amp;branch=&amp;searchopt=&amp;searchword=&amp;pageSize=10&amp;pageNum=0">2020-2nd
-				Semester Announcement of Grades and Correction period Guide</a>
-
-		</dd>
-	</dl>
-	<dl>
-		<dt>다음글</dt>
-		<dd>
-			<a
-				href="bbs.jsp?mode=view&amp;boardType_seq=159&amp;board_no=1954&amp;approve=&amp;secret=&amp;answer=&amp;branch=&amp;searchopt=&amp;searchword=&amp;pageSize=10&amp;pageNum=0">[LINC+]
-				스마트에너지시스템 융합전공 학생 모집(예비3학년)</a>
-
-		</dd>
-	</dl>
-</div>
+		</td>
+	</tr>
+</tbody>
 ```
 
 * **Error Response**<br />
