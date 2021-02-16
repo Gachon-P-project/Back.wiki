@@ -19,7 +19,7 @@
 |이름|설명|타입|필수|
 |---|---|---|---|
 |page_num|가져올 페이지 번호(0부터 시작)|Int|O|
-|major|사용자의 학과명|VARCHAR(30)|O|
+|major|사용자의 학과명 (전체공지: `가천대학교`)|VARCHAR(30)|O|
 
 * **Sample Call**
 ```
@@ -163,7 +163,7 @@ Content: { error : "null 값이 존재합니다." }
 |이름|설명|타입|필수|
 |---|---|---|---|
 |page_num|가져올 페이지 번호(0부터 시작)|Int|O|
-|major|사용자의 학과명|VARCHAR(30)|O|
+|major|사용자의 학과명 (전체공지: `가천대학교`)|VARCHAR(30)|O|
 |search|검색할 단어|String|O|
 
 * **Sample Call**
@@ -242,7 +242,7 @@ Content: { error : "null 값이 존재합니다." }
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|major|사용자의 학과명|VARCHAR(30)|O|
+|major|사용자의 학과명 (전체공지: `가천대학교`)|VARCHAR(30)|O|
 |board_no|공지사항 조회에서 전달받은 board_no|Int|O|
 
 * **Sample Call**
