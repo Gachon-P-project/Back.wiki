@@ -318,7 +318,7 @@ Code: 400 BAD REQUEST
 
 |이름|설명|타입|필수|
 |---|---|---|---|
-|major|사용자의 학과명|VARCHAR(30)|O|
+|major|사용자의 학과명|VARCHAR(30) (전체공지: `가천대학교`)|O|
 |board_no|공지사항 조회에서 전달받은 board_no|Int|O|
 
 * **Sample Call**
